@@ -1,0 +1,19 @@
+{
+  "name": "CrossSpec",
+  "releases": [
+    {
+      "version": "0.4.0-beta.1",
+      "date": "2026-12-09",
+      "notes": "First beta for testers: Revision Checker and Cert Check, with automatic updates.",
+      "min_os": "12.0",
+      "platforms": {
+        "macos-arm64": {
+          "url": "https://github.com/CrystilCore/crossspec-releases/releases/download/v0.4.0-beta.1/CrossSpec-0.4.0-beta.1-macos-arm64.zip",
+          "size": 110643834,
+          "sha256": "985f2932ce7a94742c830c56e8a6b639b40329993115ce131635ddf6696c62ad",
+          "signature": "Ox1n5+3jPIuXL5tu2ZjAje0wyrv9B1N9TOfxjufpLB5PWKTF6ceu74luo2dtyHVwF4Y9tcCJ4aHMYFOtKtV0AA=="
+        }
+      }
+    }
+  ]
+}
