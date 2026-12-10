@@ -2,6 +2,20 @@
   "name": "CrossSpec",
   "releases": [
     {
+      "version": "0.4.0-beta.2",
+      "date": "2026-12-09",
+      "notes": "Cert Check now checks chemistry: against the limits printed on the cert, published limits for about 25 common grades, and your own spec limits (Settings \u2192 Your spec limits; import from Excel). New tools: Order Review (customer PO vs your quote) and Shipping Check (packing slip or invoice vs PO). Every tool takes a folder for bulk checks. Pinch to zoom in the evidence panes. Fixes a freeze in the evidence view and tags that could get cut off.",
+      "min_os": "12.0",
+      "platforms": {
+        "macos-arm64": {
+          "url": "https://github.com/CrystilCore/crossspec-releases/releases/download/v0.4.0-beta.2/CrossSpec-0.4.0-beta.2-macos-arm64.zip",
+          "size": 116266519,
+          "sha256": "98febeb507ab6137f3ce481fd071a29392511ad556f0e5f840c4bde9477690c7",
+          "signature": "PzYsqvFaP+1m8EzYL/dcUG7shIha+KEQgr82HJZgrYAH+ZRllqvZ0XuUkTZfA2tTh6YJgHqZW/PSBvSoUCCPBA=="
+        }
+      }
+    },
+    {
       "version": "0.4.0-beta.1",
       "date": "2026-12-09",
       "notes": "First beta for testers: Revision Checker and Cert Check, with automatic updates.",
